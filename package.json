@@ -1,0 +1,14 @@
+{
+  "name": "kzn-system",
+  "version": "1.0.0",
+  "description": "Painel KZN SYSTEM - site do bot do Telegram com login e aprovação",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
