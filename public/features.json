@@ -1,0 +1,42 @@
+[
+  {
+    "id": "grupos",
+    "title": "Rajar grupos",
+    "text": "Execute as ações de grupo do bot direto pelo painel ou pelo Telegram, sem precisar abrir várias conversas.",
+    "points": [
+      "Comandos liberados somente após a aprovação do administrador",
+      "Resultado exibido na própria aba do Telegram no painel",
+      "Tudo fica registrado no histórico de logs"
+    ]
+  },
+  {
+    "id": "dados",
+    "title": "Puxar dados",
+    "text": "Peça consultas e relatórios ao bot e receba o retorno na hora, dentro do painel.",
+    "points": [
+      "Botões rápidos configurados pelo administrador",
+      "Também dá para digitar o comando manualmente",
+      "Limite de uso por minuto para manter o sistema estável"
+    ]
+  },
+  {
+    "id": "alertas",
+    "title": "Alertas",
+    "text": "Receba avisos do sistema e novidades da comunidade em tempo real pelo Telegram.",
+    "points": [
+      "Avisos de aprovação de conta",
+      "Comunicados do administrador",
+      "Notificações de status do bot"
+    ]
+  },
+  {
+    "id": "acesso",
+    "title": "Controle de acesso",
+    "text": "Cada pessoa cria o próprio login e só entra depois de aprovada pelo administrador.",
+    "points": [
+      "Cadastro com usuário e senha",
+      "Aprovação, bloqueio e exclusão feitos pelo painel ADM",
+      "Senhas armazenadas com criptografia"
+    ]
+  }
+]
